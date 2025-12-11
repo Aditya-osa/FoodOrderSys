@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hibernate-configuration>
+	<session-factory>
+		<!-- Database connection settings -->
+		<property name="hibernate.connection.driver_class">
+			com.mysql.cj.jdbc.Driver</property>
+		<property name="hibernate.connection.url">
+			jdbc:mysql://localhost:3306/foodorderdb</property>
+		<property name="hibernate.connection.username">root</property>
+		<property name="hibernate.connection.password">root75</property>
+
+		<!-- Hibernate properties -->
+		<property name="hibernate.dialect">org.hibernate.dialect.MySQL8Dialect</property>
+		<property name="hibernate.show_sql">true</property>
+		<property name="hibernate.format_sql">false</property>
+		<property name="hibernate.hbm2ddl.auto">update</property>
+
+		<!-- Entity mappings -->
+		<mapping class="com.foodordersys.User" />
+		<mapping class="com.foodordersys.FoodItem" />
+		<mapping class="com.foodordersys.CustomerInfo" />
+		<mapping class="com.foodordersys.PaymentInfo" />
+		<mapping class="com.foodordersys.FoodOrder" />
+		<mapping class="com.foodordersys.FoodFeedback" />
+
+		<!-- ADD THIS -->
+
+	</session-factory>
+</hibernate-configuration>

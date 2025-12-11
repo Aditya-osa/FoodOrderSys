@@ -1,0 +1,128 @@
+/* Full-page background */
+body {
+	font-family: Arial, sans-serif;
+	background: url('https://png.pngtree.com/thumb_back/fw800/back_our/20190620/ourmid/pngtree-restaurant-menu-background-material-image_154445.jpg') no-repeat center center fixed;
+	background-size: cover;
+	color: #fff;
+	text-align: center;
+	padding: 20px;
+	margin: 0;
+}
+
+/* Simple Order Now button */
+.order-btn {
+	background-color: #00796B;
+	color: white;
+	font-size: 18px;
+	padding: 12px 25px;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+/* Header styles */
+h1 {
+	font-size: 2.5rem;
+	margin-bottom: 15px;
+}
+
+p {
+	font-size: 1.2rem;
+	margin-bottom: 20px;
+}
+
+/* Section headers */
+h2 {
+	margin-top: 30px;
+	font-size: 2rem;
+	font-weight: bold;
+	color: whitesmoke;
+}
+
+/* Container for the links */
+div {
+	text-align: center;
+	margin: 15px 0;
+}
+
+/* Links */
+a {
+	font-size: 16px;
+	text-decoration: none;
+	color: #FFD700;
+	padding: 8px 15px;
+	margin: 0 5px;
+	background-color: #333;
+	border-radius: 5px;
+}
+
+/* Menu Item Container */
+.menu-container {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 15px;
+	margin-top: 20px;
+}
+
+/* Food box */
+.food-box {
+	background-size: cover;
+	background-position: center;
+	width: 250px;
+	height: 300px;
+	border-radius: 8px;
+	overflow: hidden;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+	text-align: left;
+	color: #fff;
+	position: relative;
+}
+
+.food-box .text {
+	position: absolute;
+	top: 15px;
+	left: 10px;
+	right: 10px;
+}
+
+.food-box .text h3 {
+	font-size: 1.3rem;
+	margin-bottom: 8px;
+}
+
+.food-box .text ul {
+	padding-left: 15px;
+	margin: 0;
+	font-size: 0.9rem;
+	line-height: 1.4;
+}
+
+.food-box .text ul li {
+	margin-bottom: 4px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	.menu-container {
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.food-box {
+		width: 90%;
+		height: 250px;
+	}
+
+	h1 {
+		font-size: 2rem;
+	}
+
+	p {
+		font-size: 1rem;
+	}
+
+	h2 {
+		font-size: 1.5rem;
+	}
+}
